@@ -26,9 +26,7 @@ function darkMode() {
         localStorage.setItem("darkMode", "disabled");
     }
 }
-if (localStorage.getItem("darkMode") == "enabled") {
-    document.body.classList.add("dark");
-}
+
 
 var username = sessionStorage.getItem("username");
 var favoritesKey = "favorites_" + username;
@@ -89,3 +87,10 @@ function toggleFavorite(button) {
 
     localStorage.setItem(favoritesKey, JSON.stringify(favorites));
     }
+window.addEventListener("load", function() {
+
+    if (localStorage.getItem("darkMode") == "enabled") {
+        document.body.classList.add("dark");
+    }
+
+});
