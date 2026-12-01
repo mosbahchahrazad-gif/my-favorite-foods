@@ -302,3 +302,28 @@ box-sizing: border-box;
 .dark .navbar {
     background-color: #444444;
 }
+/* Favorite Recipes */
+
+.food-card {
+    position: relative;
+}
+
+.favorite-button {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    background: none;
+    border: none;
+    padding: 0;
+    width: auto;
+    height: auto;
+    color: white;
+    font-size: 32px;
+    cursor: pointer;
+    z-index: 5;
+}
+
+.favorite-button.active {
+    color: #A855F7;
+}
+
