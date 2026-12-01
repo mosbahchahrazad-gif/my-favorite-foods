@@ -274,3 +274,31 @@ box-sizing: border-box;
 .site-header p {
     margin-top: 10px;
 }
+/* Dark Mode */
+
+.dark {
+    background-color: #222222;
+    color: white;
+}
+
+.dark p {
+    color: #E0E0E0;
+}
+
+.dark h1,
+.dark h2,
+.dark h3 {
+    color: #FFB36B;
+}
+
+.dark .food-card {
+    background-color: #333333;
+}
+
+.dark #feedback {
+    background-color: #333333;
+}
+
+.dark .navbar {
+    background-color: #444444;
+}
